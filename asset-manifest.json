@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/portafolio/static/css/main.ee13d69c.css",
-    "main.js": "/portafolio/static/js/main.3419fab2.js",
+    "main.css": "/portafolio/static/css/main.a2db2232.css",
+    "main.js": "/portafolio/static/js/main.291100fa.js",
     "static/js/453.3aeba0f7.chunk.js": "/portafolio/static/js/453.3aeba0f7.chunk.js",
     "static/media/fino.png": "/portafolio/static/media/fino.8347ceaad34f03c493ff.png",
     "static/media/dog_api.png": "/portafolio/static/media/dog_api.e5f246381827e4995535.png",
@@ -10,12 +10,12 @@
     "static/media/algoritmo_genetico.png": "/portafolio/static/media/algoritmo_genetico.35c1411f0d6a23197a17.png",
     "static/media/simplex.png": "/portafolio/static/media/simplex.8629dafcda4761944253.png",
     "index.html": "/portafolio/index.html",
-    "main.ee13d69c.css.map": "/portafolio/static/css/main.ee13d69c.css.map",
-    "main.3419fab2.js.map": "/portafolio/static/js/main.3419fab2.js.map",
+    "main.a2db2232.css.map": "/portafolio/static/css/main.a2db2232.css.map",
+    "main.291100fa.js.map": "/portafolio/static/js/main.291100fa.js.map",
     "453.3aeba0f7.chunk.js.map": "/portafolio/static/js/453.3aeba0f7.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.ee13d69c.css",
-    "static/js/main.3419fab2.js"
+    "static/css/main.a2db2232.css",
+    "static/js/main.291100fa.js"
   ]
 }
