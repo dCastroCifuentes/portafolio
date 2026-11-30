@@ -1,21 +1,15 @@
 .separator {
-  background-image: linear-gradient(
-     to right top,
-     #3654e7,
-     #5c52e9,
-     #874feb,
-     #914aeb,
-     #a745ea,
-     #7d68fb,
-     #4d7fff,
-     #0091ff,
-     #00acfd,
-     #00bdd9,
-     #00c8a3,
-     #6bcc70
-   );
-   height: 6px;
-   width: 40%;
-   border-radius: 3px;
-   margin: 16px 0px;
+  background: linear-gradient(
+    to right,
+    #2563eb,
+    #3b82f6,
+    #60a5fa,
+    #93c5fd,
+    #dbeafe
+  );
+  height: 4px;
+  width: 60px;
+  border-radius: 2px;
+  margin: 16px 0 24px 0;
+  opacity: 0.8;
 }

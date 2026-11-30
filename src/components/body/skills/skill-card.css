@@ -1,29 +1,50 @@
-.skill-card{
-    width: max-content;
-    padding: 8px 16px;
-    height: 120px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    margin: 6px;
-    border-radius: 8px;
+.skill-card {
+  width: max-content;
+  padding: 14px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 4px;
+  border-radius: 10px;
+  background: #f8f9fa;
+  border: 1px solid #e8e8e8;
+  transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s, background 0.2s;
+  min-width: 110px;
+}
+
+.skill-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  border-color: #dbeafe;
+  background: #fff;
 }
 
 .skill-icon {
-    font-size: 80px;
+  font-size: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
-.skill-name{
-    font-size: 18px;
+.skill-name {
+  font-size: 13px;
+  font-weight: 500;
+  color: #333;
+  margin-top: 8px;
+  text-align: center;
+  line-height: 1.3;
 }
 
 @media only screen and (max-width: 1024px) {
-    .skill-card {
-      width: max-content;
-      height: 100px;
-    }
-    .skill-icon {
-      font-size: 60px;
-    }
+  .skill-card {
+    padding: 12px 16px;
+    min-width: 95px;
+  }
+  .skill-icon {
+    font-size: 40px;
+  }
+  .skill-name {
+    font-size: 12px;
+  }
 }

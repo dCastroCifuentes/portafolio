@@ -15,12 +15,12 @@ function Web() {
     </div>
     <div className="web-option">
         <a href="#work">
-        <i class="fi-rr-briefcase option-icon"></i>Estudios
+        <i class="fi-rr-briefcase option-icon"></i>Experiencia
         </a>
     </div>
     <div className="web-option">
         <a href="#contact">
-        <i class="fi fi-rr-user option-icon"></i>Contactar
+        <i class="fi fi-rr-user option-icon"></i>Contacto
         </a>
     </div>
   </div>;

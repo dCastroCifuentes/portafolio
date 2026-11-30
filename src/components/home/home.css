@@ -1,21 +1,24 @@
 html {
-    scroll-behavior: smooth;
+  scroll-behavior: smooth;
 }
-.home{
-    display: flex;
-    flex-direction: column;
-    width: 70%;
-    margin: auto;
-    background-color: #212121;
+.home {
+  display: flex;
+  flex-direction: column;
+  width: 70%;
+  margin: auto;
+  background-color: #ffffff;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.06);
+  border-radius: 0 0 24px 24px;
 }
 
 @media only screen and (max-width: 1024px) {
   .home {
     width: 90%;
-}
+  }
 }
 @media only screen and (max-width: 512px) {
   .home {
     width: 100%;
+    border-radius: 0;
   }
 }

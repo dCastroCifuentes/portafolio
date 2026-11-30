@@ -1,17 +1,60 @@
 .contact {
-    display: flex;
-    flex-direction: column;
-    flex: 1;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding-top: 8px;
 }
+
 .section-title {
-    font-size: 32px;
-    font-weight: 700;
+  font-size: 28px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 8px;
 }
 
 .contact-container {
-    display: flex;
-    flex: 1;
-    justify-content: center;
-    text-align: center;
-    
+  display: flex;
+  flex: 1;
+  justify-content: center;
+  text-align: center;
+  padding: 24px 0;
+}
+
+.contact-left {
+  max-width: 520px;
+  width: 100%;
+}
+
+.contact-left p {
+  font-size: 17px;
+  color: #444;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.contact-email {
+  margin-top: 16px;
+}
+
+.contact-email a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  background: #2563eb;
+  color: #fff !important;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: 500;
+  font-size: 15px;
+  transition: background 0.2s, transform 0.15s;
+}
+
+.contact-email a:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+.contact-email i {
+  font-size: 18px;
 }
